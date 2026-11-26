@@ -1,0 +1,9 @@
+# Python virtual environment (recreate with: uv venv --seed --python 3.12 .venv && uv pip install -r requirements.txt)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Large data files - download separately (see README)
+IMDB Dataset.csv
+*.zip
+GoogleNews-vectors-negative300.bin*

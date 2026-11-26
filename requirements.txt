@@ -1,0 +1,14 @@
+# Core data + ML
+numpy
+pandas
+scikit-learn
+tqdm
+
+# NLP libraries used in the notebooks
+nltk
+gensim
+spacy
+
+# Jupyter kernel so VS Code can run the notebooks with this venv
+ipykernel
+ipywidgets
